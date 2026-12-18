@@ -4,7 +4,7 @@
 
 You inherit an old alchemist's notebook. Each page becomes a station: a workbench, a kiln, a forge, a garden, a research table, an altar. You go on short expeditions, bring things home, and turn them into better things. Slowly the notebook fills up.
 
-**Play it:** [thaumathurgical.vercel.app](https://thaumathurgical.vercel.app)
+**Play it:** [thaumaturgical.vercel.app](https://thaumaturgical.vercel.app)
 It runs in the browser, installs as an app on your phone, and works offline.
 
 > **About this repository.** The source code is private. This repo holds the story, the design notes and the screenshots, nothing else.
